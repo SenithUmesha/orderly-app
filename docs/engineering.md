@@ -151,7 +151,7 @@ For an order mutation, the engine can compare the local row with the server copy
 
 The comparison uses modification time together with the last-modifying device as deterministic conflict metadata rather than relying only on Firestore arrival order.
 
-The exact production conflict code remains private, but the useful principle is:
+Recent source revisions also make reconciliation revision-aware so acknowledgments cannot casually erase newer pending local work. The exact production conflict code remains private, but the useful principle is:
 
 > synchronization needs a deterministic winner that is independent of network timing.
 
@@ -314,11 +314,17 @@ This lets repeat-customer history remain useful while supporting businesses beyo
 
 ## 14. Localization
 
-The primary UI ships in:
+The current mobile source supports:
 
+- System default
 - English
 - Sinhala
 - Tamil
+- Spanish
+- Brazilian Portuguese
+- German
+
+Installed-version availability and full translation coverage are separate from source support.
 
 Flutter's generated localization flow uses ARB resources, with locale state persisted for the user and applied at the `MaterialApp` level.
 
@@ -336,6 +342,8 @@ Orderly can produce:
 - PDF business reports
 - CSV exports
 - printable/shareable output
+
+The current source also supports full `.orderly` recovery archives for supported business data and optional media, with manifest verification and legacy restore compatibility.
 
 Receipt generation uses the business profile and the order snapshot to build a document that can be previewed before sharing.
 
@@ -364,7 +372,7 @@ It provides several responsibilities outside the mobile client:
 ```text
 public marketing + legal pages
 purchase verification / relay endpoints
-pricing configuration
+fixed lifetime pricing policy
 admin tooling
 store notification handling
 account-level operations
@@ -386,7 +394,7 @@ Orderly combines:
 - analytics around important product flows
 - explicit sync-state/error reporting
 
-Sync failures preserve enough state for a later retry rather than turning a transient backend error into lost user work.
+Sync failures preserve enough state for a later retry rather than turning a transient backend error into lost user work. Recent source changes distinguish routine network and purchase outcomes from actionable defects, with bounded diagnostics and separate explicit support reporting. Instrumentation is not evidence of live ingestion or alert delivery.
 
 ---
 
@@ -409,7 +417,15 @@ Separate beta/release automation handles the more involved Android and Apple del
 
 ---
 
-## 20. What I would keep from this project
+## 20. Private order media and archive recovery
+
+Orders can be archived without deleting their history. The current mobile source also supports up to three photos per order, optional captions, local storage and private cloud synchronization for eligible accounts. Media transfers are independently retryable and scoped to the active account session. This allows ordinary order entry to stay offline-first even when media transfers fail or are delayed.
+
+Media-inclusive recovery archives are validated before restore. The production storage and authorization implementation remains private; store release and cloud-service availability must be verified separately.
+
+---
+
+## 21. What I would keep from this project
 
 If I were starting another offline-capable app tomorrow, the pieces I would carry over are not the exact classes. They are the constraints:
 
