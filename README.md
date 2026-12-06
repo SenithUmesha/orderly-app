@@ -34,17 +34,18 @@
 
 ## release status
 
-Orderly is available on the **App Store and Google Play**. The private mobile source is at **1.14.0+94**, with the 1.14.0 release candidate validated on Android and iOS. At the last confirmed checkpoint, Android build **94** was signed and ready for manual upload, while iOS build **95** was available in internal TestFlight. Public availability of 1.14.0 has not yet been confirmed.
+Orderly is available on the **App Store and Google Play**. The private mobile source is at **1.15.5+114** (December 2026 checkpoint). Store listings are the authority for the version and features available to a particular user; this showcase does not certify approval or rollout of the latest source build.
 
-**Preparing for 1.14.0:**
+Recent source improvements include:
 
-- Dedicated **Account & Security** settings, including provider-aware sign-in information and a separate contact email
-- Custom **app accent colors**, independent of receipt branding
-- **Full `.orderly` backup and restore** for supported business data and preferences
-- **System default**, English, Sinhala, Tamil, Spanish, and Brazilian Portuguese language choices
-- Simplified, fixed **Orderly Pro Lifetime** pricing at **US$49.99** as a store reference; checkout always shows the price provided by Apple or Google
+- Archive and restore completed orders without losing history.
+- Attach up to three private photos per order, add captions, and recover queued media transfers; eligible accounts can synchronize photos when cloud photo service is available.
+- Media-inclusive `.orderly` backups and restore for supported data.
+- Account & Security settings, separate contact email and customizable app accent colors.
+- System default, English, Sinhala, Tamil, Spanish, Brazilian Portuguese and German language choices.
+- More resilient offline synchronization, onboarding, purchase/restore feedback and privacy-conscious diagnostics.
 
-The established **1.13.x** improvements remain part of the app: Dashboard **Needs Attention**, editable customer messages, **Order Again**, recent/favourite items, and persistent order-detail actions. This showcase describes the product and engineering; it does not distribute the private production code or certify a store rollout.
+The established Needs Attention dashboard, editable customer messages, Order Again, recent/favourite items and persistent order-detail actions remain part of the product. Pro Lifetime remains a one-time purchase with a US$49.99 reference price and store-localized checkout.
 
 ---
 
@@ -147,11 +148,15 @@ Most cards deep-link back into filtered order views so analytics stay connected 
 
 Seller-market settings drive local currency display, date formatting, phone normalization, payment options, sample data, and courier hints without changing the lifetime purchase price.
 
-The current public release includes **English, Sinhala, and Tamil**; **Spanish, Brazilian Portuguese, and System default** selection are part of the 1.14.0 release candidate.
+The current source supports **System default, English, Sinhala, Tamil, Spanish, Brazilian Portuguese, and German**. Check the installed store version for availability.
 
 ### your data is not trapped
 
-Orderly supports CSV import/export, PDF export, printing, and receipt sharing. The 1.14.0 release candidate also adds full `.orderly` backup/restore for supported orders, customers, business settings, and preferences.
+Orderly supports CSV import/export, PDF export, printing, and receipt sharing. The current source supports full `.orderly` backup/restore for supported orders, customers, business settings, preferences and optional order photos.
+
+### archive and private order photos
+
+Completed orders can be archived and restored. Each order can have up to three photos with captions. Photos are managed separately from the normal order-entry workflow, with private local storage and retryable cross-device synchronization for eligible accounts when the service is enabled.
 
 ---
 
@@ -235,7 +240,7 @@ The current reference price is **US$49.99**. Apple and Google provide the actual
 
 Orderly is live on **iOS/iPadOS** and **Android**.
 
-The private production repository has checks for formatting, static analysis, tests, purchase/restore, social-auth configuration, pricing-model consistency, and release validation. Its build-time checks help prevent a release artifact from silently shipping with the Pro purchase path disabled. The 1.14.0 release candidate passed 300 Flutter tests and 16 Firestore-rules tests.
+The private production repository has checks for formatting, static analysis, tests, purchase/restore, social-auth configuration, pricing-model consistency, and release validation. Its build-time checks help prevent a release artifact from silently shipping with the Pro purchase path disabled. Test counts and signed artifact checks are release-specific; this public showcase does not assert current private CI or live store verification.
 
 This public repository is the **product + engineering showcase**. The production source remains private because it contains commercial app code, backend integration, signing configuration, and release infrastructure.
 
