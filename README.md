@@ -34,7 +34,7 @@
 
 ## product and release checkpoint
 
-Orderly is available on the **App Store and Google Play**. The private mobile source is at **1.15.5+114** (December 2026 checkpoint). Store listings are the authority for the version and features available to a particular user; this showcase does not certify approval or rollout of the latest source build.
+Orderly is available on the **App Store and Google Play**. The private mobile source is at **1.15.5+114** (December 2026 checkpoint). The [US App Store](https://apps.apple.com/us/app/orderly-order-tracker/id6783097161) lists **1.15.5**; Google Play lists matching purchase/restore and crash-fix notes (checked December 11, 2026). The public listings do not establish exact signed build numbers or service rollout.
 
 Recent source improvements include:
 
