@@ -32,7 +32,7 @@
 
 ---
 
-## release status
+## product and release checkpoint
 
 Orderly is available on the **App Store and Google Play**. The private mobile source is at **1.15.5+114** (December 2026 checkpoint). Store listings are the authority for the version and features available to a particular user; this showcase does not certify approval or rollout of the latest source build.
 
@@ -45,7 +45,7 @@ Recent source improvements include:
 - System default, English, Sinhala, Tamil, Spanish, Brazilian Portuguese and German language choices.
 - More resilient offline synchronization, onboarding, purchase/restore feedback and privacy-conscious diagnostics.
 
-The established Needs Attention dashboard, editable customer messages, Order Again, recent/favourite items and persistent order-detail actions remain part of the product. Pro Lifetime remains a one-time purchase with a US$49.99 reference price and store-localized checkout.
+The established Needs Attention dashboard, editable customer messages, Order Again, recent/favourite items and persistent order-detail actions remain part of the product. As an independently operated commercial product, Orderly also includes purchase/restore support, entitlement reconciliation, and feedback-driven improvements from paying customers. Pro Lifetime remains a one-time purchase with a US$49.99 reference price and store-localized checkout.
 
 ---
 
@@ -101,7 +101,7 @@ Known customers can be filled from phone history. Recent and favourite items spe
 
 ### follow-up that stays actionable
 
-The 1.13.x line added a dedicated **Needs Attention** surface to Dashboard. It brings together overdue work, orders due today, payment follow-ups, and unanswered customers with direct links back into matching order views.
+A dedicated **Needs Attention** surface on Dashboard brings together overdue work, orders due today, payment follow-ups, and unanswered customers with direct links back into matching order views.
 
 Daily reminders can surface the same operational context and open Dashboard when tapped.
 
