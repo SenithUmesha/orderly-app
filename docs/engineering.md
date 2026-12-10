@@ -447,4 +447,4 @@ This repository is a public engineering showcase. The production source, store c
 
 ### December 2026 source checkpoint
 
-The mobile source is 1.15.5+114. Recent work includes order archiving, captioned private order photos, retryable media transfers with account-session protection, media-inclusive recovery archives, revision-aware sync and combined schema migrations, plus purchase-stage diagnostics and more resilient onboarding/settings. Store rollout and cloud photo availability are independently verified; this is engineering evidence, not a claim that every feature is live on every platform.
+The mobile source is 1.15.5+114. Recent work includes order archiving, captioned private order photos, retryable media transfers with account-session protection, media-inclusive recovery archives, revision-aware sync and combined schema migrations, plus purchase-stage diagnostics and more resilient onboarding/settings. The US App Store lists 1.15.5, and Google Play shows matching maintenance release notes (checked December 11, 2026). Exact signed build numbers and cloud photo service availability are separate verification boundaries.
