@@ -82,12 +82,33 @@ That local-first loop is the core of the product.
 
 ## a quick look
 
+Screenshots from the current [product website](https://www.orderlyapp.app/), preserved here in the same gallery order.
+
 <p align="center">
-  <img src="https://www.orderlyapp.app/images/screenshot-dashboard.png" width="23%" alt="Orderly dashboard" />
-  <img src="https://www.orderlyapp.app/images/screenshot-quick-add.png" width="23%" alt="Orderly quick add order" />
-  <img src="https://www.orderlyapp.app/images/screenshot-orders.png" width="23%" alt="Orderly orders list" />
-  <img src="https://www.orderlyapp.app/images/screenshot-customers.png" width="23%" alt="Orderly customer list" />
+  <img src="assets/screenshots/screenshot-dashboard.webp" width="23%" alt="Orderly Dashboard" />
+  <img src="assets/screenshots/screenshot-quick-add.webp" width="23%" alt="Orderly Quick Add Order" />
+  <img src="assets/screenshots/screenshot-orders.webp" width="23%" alt="Orderly Order List" />
+  <img src="assets/screenshots/screenshot-order-detail.webp" width="23%" alt="Orderly Order Details" />
 </p>
+
+<p align="center">
+  <img src="assets/screenshots/screenshot-customers.webp" width="30%" alt="Orderly Customers" />
+  <img src="assets/screenshots/screenshot-customer-history.webp" width="30%" alt="Orderly Customer History" />
+  <img src="assets/screenshots/screenshot-receipt.webp" width="30%" alt="Orderly PDF Receipt" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/screenshot-insights.webp" width="30%" alt="Orderly Sales Insights" />
+  <img src="assets/screenshots/screenshot-branding.webp" width="30%" alt="Orderly Receipt Branding" />
+  <img src="assets/screenshots/screenshot-app-color-changed.webp" width="30%" alt="Orderly App Appearance" />
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/screenshot-languages.webp" width="30%" alt="Orderly App Languages" />
+  <img src="assets/screenshots/screenshot-whatsapp-templates.webp" width="30%" alt="Orderly Message Templates" />
+  <img src="assets/screenshots/screenshot-settings.webp" width="30%" alt="Orderly Settings and Data" />
+</p>
+
 
 ---
 
